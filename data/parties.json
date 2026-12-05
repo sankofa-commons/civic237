@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2026-12-05",
+  "source": {
+    "id": "minat-elecam-parties",
+    "label": {
+      "fr": "Registre MINAT / ELECAM des formations politiques",
+      "en": "MINAT / ELECAM political party registry"
+    }
+  },
+  "parties": [
+    {
+      "id": "fsnc",
+      "acronym": { "fr": "FSNC", "en": "FSNC" },
+      "name": {
+        "fr": "Front pour le salut national du Cameroun",
+        "en": "Cameroon National Salvation Front"
+      },
+      "accentColor": "#0f766e"
+    },
+    {
+      "id": "mdr",
+      "acronym": { "fr": "MDR", "en": "MDR" },
+      "name": {
+        "fr": "Mouvement pour la défense de la République",
+        "en": "Movement for the Defence of the Republic"
+      },
+      "accentColor": "#475569"
+    },
+    {
+      "id": "mrc",
+      "acronym": { "fr": "MRC", "en": "CRM" },
+      "name": {
+        "fr": "Mouvement pour la renaissance du Cameroun",
+        "en": "Cameroon Renaissance Movement"
+      },
+      "accentColor": "#1d4ed8"
+    },
+    {
+      "id": "pcrn",
+      "acronym": { "fr": "PCRN", "en": "PCRN" },
+      "name": {
+        "fr": "Parti camerounais pour la réconciliation nationale",
+        "en": "Cameroonian Party for National Reconciliation"
+      },
+      "accentColor": "#b45309"
+    },
+    {
+      "id": "rdpc",
+      "acronym": { "fr": "RDPC", "en": "CPDM" },
+      "name": {
+        "fr": "Rassemblement démocratique du peuple camerounais",
+        "en": "Cameroon People's Democratic Movement"
+      },
+      "accentColor": "#166534"
+    },
+    {
+      "id": "sdf",
+      "acronym": { "fr": "SDF", "en": "SDF" },
+      "name": {
+        "fr": "Front social-démocrate",
+        "en": "Social Democratic Front"
+      },
+      "accentColor": "#15803d"
+    },
+    {
+      "id": "udc",
+      "acronym": { "fr": "UDC", "en": "CDU" },
+      "name": {
+        "fr": "Union démocratique du Cameroun",
+        "en": "Cameroon Democratic Union"
+      },
+      "accentColor": "#7c2d12"
+    },
+    {
+      "id": "ums",
+      "acronym": { "fr": "UMS", "en": "UMS" },
+      "name": {
+        "fr": "Union des mouvements socialistes",
+        "en": "Union of Socialist Movements"
+      },
+      "accentColor": "#9a3412"
+    },
+    {
+      "id": "undp",
+      "acronym": { "fr": "UNDP", "en": "NUDP" },
+      "name": {
+        "fr": "Union nationale pour la démocratie et le progrès",
+        "en": "National Union for Democracy and Progress"
+      },
+      "accentColor": "#0369a1"
+    }
+  ]
+}

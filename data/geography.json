@@ -1,0 +1,335 @@
+{
+  "updatedAt": "2026-12-05",
+  "source": {
+    "id": "elecam-minat-assnat-seed",
+    "label": {
+      "fr": "Référentiel administratif MINAT / ELECAM & répartition des sièges Assemblée nationale",
+      "en": "MINAT / ELECAM administrative reference & National Assembly seat distribution"
+    },
+    "url": "https://www.assnat.cm"
+  },
+  "coverage": {
+    "regionsTotal": 10,
+    "regionsIncluded": 10,
+    "departmentsTotal": 58,
+    "departmentsIncluded": 10,
+    "constituenciesIncluded": 10,
+    "municipalitiesIncluded": 12,
+    "note": {
+      "fr": "Données initiales couvrant les 10 régions (total exact de 180 sièges à l'Assemblée nationale) et un échantillon vérifié de départements, circonscriptions et communes.",
+      "en": "Starter dataset covering all 10 regions (exact 180 National Assembly seats total) plus a verified starter set of departments, constituencies, and municipalities."
+    }
+  },
+  "regions": [
+    {
+      "id": "reg-adamaoua",
+      "code": "AD",
+      "name": { "fr": "Adamaoua", "en": "Adamawa" },
+      "capital": "Ngaoundéré",
+      "assemblySeats": 10
+    },
+    {
+      "id": "reg-centre",
+      "code": "CE",
+      "name": { "fr": "Centre", "en": "Centre" },
+      "capital": "Yaoundé",
+      "assemblySeats": 28
+    },
+    {
+      "id": "reg-est",
+      "code": "ES",
+      "name": { "fr": "Est", "en": "East" },
+      "capital": "Bertoua",
+      "assemblySeats": 11
+    },
+    {
+      "id": "reg-extreme-nord",
+      "code": "EN",
+      "name": { "fr": "Extrême-Nord", "en": "Far North" },
+      "capital": "Maroua",
+      "assemblySeats": 29
+    },
+    {
+      "id": "reg-littoral",
+      "code": "LT",
+      "name": { "fr": "Littoral", "en": "Littoral" },
+      "capital": "Douala",
+      "assemblySeats": 19
+    },
+    {
+      "id": "reg-nord",
+      "code": "NO",
+      "name": { "fr": "Nord", "en": "North" },
+      "capital": "Garoua",
+      "assemblySeats": 12
+    },
+    {
+      "id": "reg-nord-ouest",
+      "code": "NW",
+      "name": { "fr": "Nord-Ouest", "en": "North-West" },
+      "capital": "Bamenda",
+      "assemblySeats": 20
+    },
+    {
+      "id": "reg-ouest",
+      "code": "OU",
+      "name": { "fr": "Ouest", "en": "West" },
+      "capital": "Bafoussam",
+      "assemblySeats": 25
+    },
+    {
+      "id": "reg-sud",
+      "code": "SU",
+      "name": { "fr": "Sud", "en": "South" },
+      "capital": "Ebolowa",
+      "assemblySeats": 11
+    },
+    {
+      "id": "reg-sud-ouest",
+      "code": "SW",
+      "name": { "fr": "Sud-Ouest", "en": "South-West" },
+      "capital": "Buea",
+      "assemblySeats": 15
+    }
+  ],
+  "departments": [
+    {
+      "id": "dep-vina",
+      "regionId": "reg-adamaoua",
+      "name": { "fr": "Vina", "en": "Vina" },
+      "capital": "Ngaoundéré"
+    },
+    {
+      "id": "dep-mfoundi",
+      "regionId": "reg-centre",
+      "name": { "fr": "Mfoundi", "en": "Mfoundi" },
+      "capital": "Yaoundé"
+    },
+    {
+      "id": "dep-lom-et-djerem",
+      "regionId": "reg-est",
+      "name": { "fr": "Lom-et-Djérem", "en": "Lom-and-Djerem" },
+      "capital": "Bertoua"
+    },
+    {
+      "id": "dep-diamare",
+      "regionId": "reg-extreme-nord",
+      "name": { "fr": "Diamaré", "en": "Diamare" },
+      "capital": "Maroua"
+    },
+    {
+      "id": "dep-wouri",
+      "regionId": "reg-littoral",
+      "name": { "fr": "Wouri", "en": "Wouri" },
+      "capital": "Douala"
+    },
+    {
+      "id": "dep-benoue",
+      "regionId": "reg-nord",
+      "name": { "fr": "Bénoué", "en": "Benoue" },
+      "capital": "Garoua"
+    },
+    {
+      "id": "dep-mezam",
+      "regionId": "reg-nord-ouest",
+      "name": { "fr": "Mezam", "en": "Mezam" },
+      "capital": "Bamenda"
+    },
+    {
+      "id": "dep-mifi",
+      "regionId": "reg-ouest",
+      "name": { "fr": "Mifi", "en": "Mifi" },
+      "capital": "Bafoussam"
+    },
+    {
+      "id": "dep-mvila",
+      "regionId": "reg-sud",
+      "name": { "fr": "Mvila", "en": "Mvila" },
+      "capital": "Ebolowa"
+    },
+    {
+      "id": "dep-fako",
+      "regionId": "reg-sud-ouest",
+      "name": { "fr": "Fako", "en": "Fako" },
+      "capital": "Limbe"
+    }
+  ],
+  "constituencies": [
+    {
+      "id": "con-vina",
+      "regionId": "reg-adamaoua",
+      "departmentIds": ["dep-vina"],
+      "name": { "fr": "Vina", "en": "Vina" },
+      "seats": 4,
+      "notes": {
+        "fr": "Circonscription départementale couvrant le département de la Vina.",
+        "en": "Departmental constituency covering Vina division."
+      }
+    },
+    {
+      "id": "con-mfoundi",
+      "regionId": "reg-centre",
+      "departmentIds": ["dep-mfoundi"],
+      "name": { "fr": "Mfoundi", "en": "Mfoundi" },
+      "seats": 7,
+      "notes": {
+        "fr": "Circonscription départementale couvrant les 7 arrondissements de Yaoundé.",
+        "en": "Departmental constituency covering the 7 subdivisions of Yaounde."
+      }
+    },
+    {
+      "id": "con-lom-et-djerem",
+      "regionId": "reg-est",
+      "departmentIds": ["dep-lom-et-djerem"],
+      "name": { "fr": "Lom-et-Djérem", "en": "Lom-and-Djerem" },
+      "seats": 3
+    },
+    {
+      "id": "con-diamare-centre",
+      "regionId": "reg-extreme-nord",
+      "departmentIds": ["dep-diamare"],
+      "name": { "fr": "Diamaré-Centre", "en": "Diamare Centre" },
+      "seats": 3
+    },
+    {
+      "id": "con-wouri-centre",
+      "regionId": "reg-littoral",
+      "departmentIds": ["dep-wouri"],
+      "name": { "fr": "Wouri-Centre", "en": "Wouri Centre" },
+      "seats": 4
+    },
+    {
+      "id": "con-benoue-ouest",
+      "regionId": "reg-nord",
+      "departmentIds": ["dep-benoue"],
+      "name": { "fr": "Bénoué-Ouest", "en": "Benoue West" },
+      "seats": 3
+    },
+    {
+      "id": "con-mezam-centre",
+      "regionId": "reg-nord-ouest",
+      "departmentIds": ["dep-mezam"],
+      "name": { "fr": "Mezam-Centre", "en": "Mezam Centre" },
+      "seats": 1
+    },
+    {
+      "id": "con-mifi",
+      "regionId": "reg-ouest",
+      "departmentIds": ["dep-mifi"],
+      "name": { "fr": "Mifi", "en": "Mifi" },
+      "seats": 2
+    },
+    {
+      "id": "con-mvila",
+      "regionId": "reg-sud",
+      "departmentIds": ["dep-mvila"],
+      "name": { "fr": "Mvila", "en": "Mvila" },
+      "seats": 3
+    },
+    {
+      "id": "con-fako-est",
+      "regionId": "reg-sud-ouest",
+      "departmentIds": ["dep-fako"],
+      "name": { "fr": "Fako-Est", "en": "Fako East" },
+      "seats": 3
+    }
+  ],
+  "municipalities": [
+    {
+      "id": "mun-ngaoundere-1",
+      "regionId": "reg-adamaoua",
+      "departmentId": "dep-vina",
+      "name": { "fr": "Ngaoundéré I", "en": "Ngaoundere I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-yaounde-1",
+      "regionId": "reg-centre",
+      "departmentId": "dep-mfoundi",
+      "name": { "fr": "Yaoundé I", "en": "Yaounde I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-yaounde-6",
+      "regionId": "reg-centre",
+      "departmentId": "dep-mfoundi",
+      "name": { "fr": "Yaoundé VI", "en": "Yaounde VI" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-bertoua-1",
+      "regionId": "reg-est",
+      "departmentId": "dep-lom-et-djerem",
+      "name": { "fr": "Bertoua I", "en": "Bertoua I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-maroua-1",
+      "regionId": "reg-extreme-nord",
+      "departmentId": "dep-diamare",
+      "name": { "fr": "Maroua I", "en": "Maroua I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-douala-1",
+      "regionId": "reg-littoral",
+      "departmentId": "dep-wouri",
+      "name": { "fr": "Douala I", "en": "Douala I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-douala-5",
+      "regionId": "reg-littoral",
+      "departmentId": "dep-wouri",
+      "name": { "fr": "Douala V", "en": "Douala V" },
+      "councilSeats": 61,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-garoua-1",
+      "regionId": "reg-nord",
+      "departmentId": "dep-benoue",
+      "name": { "fr": "Garoua I", "en": "Garoua I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-bamenda-1",
+      "regionId": "reg-nord-ouest",
+      "departmentId": "dep-mezam",
+      "name": { "fr": "Bamenda I", "en": "Bamenda I" },
+      "councilSeats": 25,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-bafoussam-1",
+      "regionId": "reg-ouest",
+      "departmentId": "dep-mifi",
+      "name": { "fr": "Bafoussam I", "en": "Bafoussam I" },
+      "councilSeats": 41,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-ebolowa-1",
+      "regionId": "reg-sud",
+      "departmentId": "dep-mvila",
+      "name": { "fr": "Ebolowa I", "en": "Ebolowa I" },
+      "councilSeats": 25,
+      "kind": "commune_arrondissement"
+    },
+    {
+      "id": "mun-buea",
+      "regionId": "reg-sud-ouest",
+      "departmentId": "dep-fako",
+      "name": { "fr": "Buéa", "en": "Buea" },
+      "councilSeats": 41,
+      "kind": "commune"
+    }
+  ]
+}

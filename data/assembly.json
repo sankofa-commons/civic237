@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-12-05",
+  "source": {
+    "id": "ipu-assnat-2020-cycle",
+    "label": {
+      "fr": "Assemblée nationale du Cameroun / Conseil constitutionnel / UIP Parline",
+      "en": "National Assembly of Cameroon / Constitutional Council / IPU Parline"
+    },
+    "url": "https://www.assnat.cm"
+  },
+  "totalSeats": 180,
+  "chamberName": {
+    "fr": "Assemblée nationale",
+    "en": "National Assembly"
+  },
+  "excludedChamberNote": {
+    "fr": "Le Sénat (100 sièges) est exclu de cette version ; seule la chambre basse (180 sièges) est couverte.",
+    "en": "The Senate (100 seats) is excluded from this release; only the lower chamber (180 seats) is covered."
+  },
+  "outgoingTerm": {
+    "label": {
+      "fr": "Législature sortante (cycle 2020)",
+      "en": "Outgoing legislature (2020 cycle)"
+    },
+    "electionDate": "2020-02-09",
+    "status": "official",
+    "source": {
+      "id": "ipu-assnat-2020-cycle",
+      "label": {
+        "fr": "Résultats définitifs après reprises partielles (Conseil constitutionnel / UIP Parline)",
+        "en": "Final results including partial re-runs (Constitutional Council / IPU Parline)"
+      },
+      "url": "https://www.assnat.cm"
+    },
+    "updatedAt": "2026-12-05",
+    "partySeats": [
+      { "partyId": "fsnc", "seats": 3 },
+      { "partyId": "mdr", "seats": 2 },
+      { "partyId": "pcrn", "seats": 5 },
+      { "partyId": "rdpc", "seats": 152 },
+      { "partyId": "sdf", "seats": 5 },
+      { "partyId": "udc", "seats": 4 },
+      { "partyId": "ums", "seats": 2 },
+      { "partyId": "undp", "seats": 7 }
+    ]
+  },
+  "election2027": {
+    "electionDate": "2027-02-07",
+    "status": "pre_election",
+    "resultsAvailable": false,
+    "totalSeats": 180,
+    "statusNote": {
+      "fr": "Scrutin prévu le 7 février 2027. Aucun résultat n'est disponible avant la clôture du vote et la proclamation officielle par le Conseil constitutionnel.",
+      "en": "Election scheduled for February 7, 2027. No results are available prior to voting and official proclamation by the Constitutional Council."
+    },
+    "source": {
+      "id": "constitutional-council-2027",
+      "label": {
+        "fr": "Conseil constitutionnel — En attente du scrutin du 7 février 2027",
+        "en": "Constitutional Council — Awaiting February 7, 2027 election"
+      }
+    },
+    "updatedAt": "2026-12-05",
+    "partySeats": []
+  }
+}

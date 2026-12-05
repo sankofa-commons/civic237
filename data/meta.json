@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": {
+    "name": "Civic237",
+    "domain": "civic237.org",
+    "organization": "Sankofa Labs",
+    "repository": "sankofa-labs/civic237",
+    "tagline": {
+      "fr": "Un projet civique ouvert par Sankofa Labs",
+      "en": "An open civic project by Sankofa Labs"
+    }
+  },
+  "election": {
+    "date": "2027-02-07",
+    "candidateListsExpectedDate": "2026-12-09",
+    "scope": ["legislative", "municipal"],
+    "excludedScopeNote": {
+      "fr": "Le Sénat n'est pas inclus dans cette version : Civic237 couvre uniquement les élections législatives et municipales du 7 février 2027.",
+      "en": "The Senate is excluded for now: Civic237 currently covers only the February 7, 2027 legislative and municipal elections."
+    },
+    "neutralityNotice": {
+      "fr": "Neutralité éditoriale : toutes les listes, circonscriptions, communes et formations politiques sont triées par ordre alphabétique sans mise en avant éditoriale.",
+      "en": "Editorial neutrality: all lists, constituencies, municipalities, and political parties are sorted alphabetically with no editorial ranking."
+    }
+  },
+  "offline": {
+    "staticExport": true,
+    "estimatedInitialPayloadKb": 95,
+    "note": {
+      "fr": "Conçu pour les connexions 2G/3G et les téléphones modestes : pages statiques pré-générées, zéro bibliothèque lourde de graphiques ou d'icônes, et cache navigateur persistant.",
+      "en": "Built for 2G/3G networks and modest phones: pre-rendered static pages, zero heavy charting or icon libraries, and persistent browser caching."
+    }
+  },
+  "datasets": [
+    {
+      "key": "geography",
+      "file": "data/geography.json",
+      "title": {
+        "fr": "Limites, circonscriptions et communes",
+        "en": "Boundaries, constituencies & municipalities"
+      },
+      "status": "seed",
+      "updatedAt": "2026-12-05",
+      "source": {
+        "id": "elecam-minat-assnat-seed",
+        "label": {
+          "fr": "Référentiel administratif MINAT / ELECAM & Assemblée nationale (jeu initial)",
+          "en": "MINAT / ELECAM & National Assembly administrative reference (initial seed)"
+        },
+        "url": "https://www.assnat.cm"
+      },
+      "coverageNote": {
+        "fr": "Les 10 régions (180 sièges au total) sont incluses ; départements, circonscriptions et communes pilotes en cours d'extension vers les 58 départements et 360 communes.",
+        "en": "All 10 regions (180 total seats) are included; starter departments, constituencies, and municipalities are being expanded toward all 58 departments and 360 municipalities."
+      }
+    },
+    {
+      "key": "parties",
+      "file": "data/parties.json",
+      "title": {
+        "fr": "Partis politiques légalement reconnus",
+        "en": "Legally recognized political parties"
+      },
+      "status": "preliminary",
+      "updatedAt": "2026-12-05",
+      "source": {
+        "id": "minat-elecam-parties",
+        "label": {
+          "fr": "Registre MINAT / ELECAM des partis représentés et actifs",
+          "en": "MINAT / ELECAM registry of represented and active parties"
+        }
+      },
+      "coverageNote": {
+        "fr": "Inclut les formations siégeant à l'Assemblée nationale sortante et d'autres partis actifs ; complété dès la publication officielle des listes.",
+        "en": "Includes parties represented in the outgoing National Assembly and additional active parties; updated upon official list publication."
+      }
+    },
+    {
+      "key": "lists2027",
+      "file": "data/lists-2027.json",
+      "title": {
+        "fr": "Listes de candidatures 2027",
+        "en": "2027 candidate lists"
+      },
+      "status": "awaiting_publication",
+      "updatedAt": "2026-12-05",
+      "source": {
+        "id": "elecam-official-lists-2027",
+        "label": {
+          "fr": "ELECAM — Publication officielle des listes attendue le 9 décembre 2026",
+          "en": "ELECAM — Official candidate list publication expected December 9, 2026"
+        },
+        "url": "https://www.elecam.cm"
+      },
+      "coverageNote": {
+        "fr": "Schéma prêt pour l'intégration automatique des listes officielles publiées à partir du 9 décembre 2026.",
+        "en": "Schema ready for structured integration of official candidate lists expected from December 9, 2026."
+      }
+    },
+    {
+      "key": "assembly",
+      "file": "data/assembly.json",
+      "title": {
+        "fr": "Composition de l'Assemblée nationale (180 sièges)",
+        "en": "National Assembly composition (180 seats)"
+      },
+      "status": "official",
+      "updatedAt": "2026-12-05",
+      "source": {
+        "id": "ipu-assnat-2020-cycle",
+        "label": {
+          "fr": "Assemblée nationale du Cameroun / Conseil constitutionnel / UIP Parline (cycle 2020)",
+          "en": "National Assembly of Cameroon / Constitutional Council / IPU Parline (2020 cycle)"
+        },
+        "url": "https://www.assnat.cm"
+      },
+      "coverageNote": {
+        "fr": "Composition sortante complète (180 sièges) ; résultats 2027 en statut pré-électoral jusqu'à la proclamation officielle après le 7 février 2027.",
+        "en": "Complete outgoing composition (180 seats); 2027 results remain in pre-election status until official proclamation after February 7, 2027."
+      }
+    }
+  ]
+}

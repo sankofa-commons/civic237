@@ -1,0 +1,33 @@
+{
+  "name": "civic237",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Civic237 — Open, low-bandwidth bilingual civic data explorer for Cameroon's February 7, 2027 legislative and municipal elections by Sankofa Labs.",
+  "homepage": "https://civic237.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sankofa-labs/civic237.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate-data.ts"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "zod": "^3.24.1"
+  }
+}
