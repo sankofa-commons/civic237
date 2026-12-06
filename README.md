@@ -1,4 +1,4 @@
-# Civic237 (`sankofa-labs/civic237`)
+# Civic237 (`sankofa-commons/civic237`)
 
 > **An open civic project by Sankofa Labs** / **Un projet civique ouvert par Sankofa Labs**
 > Domain: `civic237.org`

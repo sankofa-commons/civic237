@@ -6,7 +6,7 @@
   "homepage": "https://civic237.org",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sankofa-labs/civic237.git"
+    "url": "https://github.com/sankofa-commons/civic237.git"
   },
   "scripts": {
     "dev": "next dev",
