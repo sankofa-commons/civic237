@@ -7,7 +7,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Civic237 — Cameroon 2027 Legislative & Municipal Elections",
   description:
-    "Open, bilingual (FR/EN), low-bandwidth civic data explorer for Cameroon's February 7, 2027 legislative and municipal elections by Sankofa Labs.",
+    "An open civic project by Sankofa Commons. Bilingual (FR/EN), low-bandwidth explorer for Cameroon's February 7, 2027 legislative and municipal elections.",
 };
 
 export const viewport: Viewport = {

@@ -3,11 +3,11 @@
   "project": {
     "name": "Civic237",
     "domain": "civic237.org",
-    "organization": "Sankofa Labs",
+    "organization": "Sankofa Commons",
     "repository": "sankofa-commons/civic237",
     "tagline": {
-      "fr": "Un projet civique ouvert par Sankofa Labs",
-      "en": "An open civic project by Sankofa Labs"
+      "fr": "Un projet civique ouvert par Sankofa Commons",
+      "en": "An open civic project by Sankofa Commons"
     }
   },
   "election": {
@@ -25,7 +25,7 @@
   },
   "offline": {
     "staticExport": true,
-    "estimatedInitialPayloadKb": 95,
+    "estimatedInitialPayloadKb": 125,
     "note": {
       "fr": "Conçu pour les connexions 2G/3G et les téléphones modestes : pages statiques pré-générées, zéro bibliothèque lourde de graphiques ou d'icônes, et cache navigateur persistant.",
       "en": "Built for 2G/3G networks and modest phones: pre-rendered static pages, zero heavy charting or icon libraries, and persistent browser caching."

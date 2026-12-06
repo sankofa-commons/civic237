@@ -2,6 +2,20 @@
 
 :root {
   color-scheme: light;
+  --cv-primary: #003a3e;
+  --cv-primary-container: #0f5257;
+  --cv-secondary: #ac3400;
+  --cv-secondary-container: #ffdbd0;
+  --cv-on-secondary-container: #5d1800;
+  --cv-success: #15652e;
+  --cv-success-container: #dcfce7;
+  --cv-on-success-container: #0e441f;
+  --cv-surface: #f7f9fb;
+  --cv-surface-card: #ffffff;
+  --cv-surface-low: #f2f4f6;
+  --cv-ink: #191c1e;
+  --cv-ink-muted: #404849;
+  --cv-outline-variant: #bfc8c9;
 }
 
 html {
@@ -11,7 +25,17 @@ html {
 }
 
 body {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--cv-surface);
+  color: var(--cv-ink);
   margin: 0;
+}
+
+.font-editorial {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.font-mono-meta {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", monospace;
+  font-variant-numeric: tabular-nums;
 }

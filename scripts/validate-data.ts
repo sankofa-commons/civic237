@@ -295,6 +295,21 @@ function main() {
     }
   }
 
+  const datasetUpdatedAtByKey: Record<string, string> = {
+    geography: geography.updatedAt,
+    parties: parties.updatedAt,
+    lists2027: lists2027.updatedAt,
+    assembly: assembly.updatedAt,
+  };
+  for (const ds of meta.datasets) {
+    const expectedUpdatedAt = datasetUpdatedAtByKey[ds.key];
+    if (expectedUpdatedAt && ds.updatedAt !== expectedUpdatedAt) {
+      errors.push(
+        `meta.datasets["${ds.key}"].updatedAt (${ds.updatedAt}) does not match ${ds.file} updatedAt (${expectedUpdatedAt})`,
+      );
+    }
+  }
+
   const regionIds = collectUniqueErrors(
     "region.id",
     geography.regions.map((r) => r.id),
@@ -320,14 +335,20 @@ function main() {
     }
   }
 
-  const constituencyMap = new Map<string, string>();
+  const constituencyMap = new Map<
+    string,
+    { regionId: string; departmentIds: string[] }
+  >();
   collectUniqueErrors(
     "constituency.id",
     geography.constituencies.map((c) => c.id),
     errors,
   );
   for (const con of geography.constituencies) {
-    constituencyMap.set(con.id, con.regionId);
+    constituencyMap.set(con.id, {
+      regionId: con.regionId,
+      departmentIds: con.departmentIds,
+    });
     if (!regionIds.has(con.regionId)) {
       errors.push(
         `Constituency "${con.id}" references unknown regionId "${con.regionId}"`,
@@ -447,14 +468,28 @@ function main() {
           `Legislative candidate list "${list.id}" is missing constituencyId`,
         );
       } else {
-        const conRegion = constituencyMap.get(list.constituencyId);
-        if (!conRegion) {
+        const conInfo = constituencyMap.get(list.constituencyId);
+        if (!conInfo) {
           errors.push(
             `Legislative candidate list "${list.id}" references unknown constituencyId "${list.constituencyId}"`,
           );
-        } else if (conRegion !== list.regionId) {
+        } else {
+          if (conInfo.regionId !== list.regionId) {
+            errors.push(
+              `Legislative candidate list "${list.id}" region mismatches constituency "${list.constituencyId}"`,
+            );
+          }
+          if (!conInfo.departmentIds.includes(list.departmentId)) {
+            errors.push(
+              `Legislative candidate list "${list.id}" department "${list.departmentId}" is not in constituency "${list.constituencyId}"`,
+            );
+          }
+        }
+      }
+      for (const candidate of list.candidates) {
+        if (candidate.role === "councillor") {
           errors.push(
-            `Legislative candidate list "${list.id}" region mismatches constituency "${list.constituencyId}"`,
+            `Legislative candidate list "${list.id}" candidate #${candidate.order} has invalid role "councillor"`,
           );
         }
       }
@@ -480,6 +515,23 @@ function main() {
           );
         }
       }
+      for (const candidate of list.candidates) {
+        if (candidate.role !== "councillor") {
+          errors.push(
+            `Municipal candidate list "${list.id}" candidate #${candidate.order} must have role "councillor"`,
+          );
+        }
+      }
+    }
+
+    const seenOrders = new Set<number>();
+    for (const candidate of list.candidates) {
+      if (seenOrders.has(candidate.order)) {
+        errors.push(
+          `Candidate list "${list.id}" has duplicate candidate order ${candidate.order}`,
+        );
+      }
+      seenOrders.add(candidate.order);
     }
   }
 

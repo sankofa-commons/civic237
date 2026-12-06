@@ -1,6 +1,6 @@
 # Civic237 (`sankofa-commons/civic237`)
 
-> **An open civic project by Sankofa Labs** / **Un projet civique ouvert par Sankofa Labs**
+> **An open civic project by Sankofa Commons** / **Un projet civique ouvert par Sankofa Commons**
 > Domain: `civic237.org`
 
 Civic237 is a bilingual (`FR | EN`), low-bandwidth civic information explorer for **Cameroon's February 7, 2027 legislative and municipal elections**. It is built for fast, reliable access on 2G/3G networks and modest mobile devices via a Next.js static export (`output: "export"`).

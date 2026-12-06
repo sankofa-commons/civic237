@@ -2,7 +2,7 @@
   "name": "civic237",
   "version": "0.1.0",
   "private": true,
-  "description": "Civic237 — Open, low-bandwidth bilingual civic data explorer for Cameroon's February 7, 2027 legislative and municipal elections by Sankofa Labs.",
+  "description": "Civic237 — Open, low-bandwidth bilingual civic data explorer for Cameroon's February 7, 2027 legislative and municipal elections by Sankofa Commons.",
   "homepage": "https://civic237.org",
   "repository": {
     "type": "git",

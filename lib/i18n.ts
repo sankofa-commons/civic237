@@ -5,81 +5,114 @@ export const LANGUAGE_STORAGE_KEY = "civic237_lang";
 
 export interface UIStrings {
   brandName: string;
-  electionSubtitle: string;
+  headerStatusReady: string;
+  headerStatusOnline: string;
+  headerStatusOffline: string;
   nav: {
-    boundaries: string;
+    explorer: string;
     lists: string;
     assembly: string;
-    status: string;
+    data: string;
   };
   common: {
+    sortedAlphabetically: string;
     alphabeticalNotice: string;
     senateExcludedShort: string;
     sourceLabel: string;
-    updatedLabel: string;
     allRegions: string;
     allDepartments: string;
-    allParties: string;
     regionLabel: string;
     departmentLabel: string;
-    partyLabel: string;
     seatsUnit: string;
     seatUnitSingular: string;
-    councilSeatsUnit: string;
+    listsUnit: string;
+    listUnitSingular: string;
     noResults: string;
     skipToContent: string;
+    clearSearch: string;
   };
   boundaries: {
+    eyebrow: string;
+    liteTag: string;
     title: string;
     lead: string;
-    modeLegislative: string;
-    modeMunicipal: string;
-    constituenciesHeading: string;
-    municipalitiesHeading: string;
-    departmentsCovered: string;
-    capitalLabel: string;
-    coverageBanner: string;
-    kindCommune: string;
-    kindArrondissement: string;
-  };
-  lists: {
-    title: string;
-    lead: string;
-    filterAllTypes: string;
+    searchPlaceholder: string;
+    browseHeading: string;
+    sortedAz: string;
+    stepRegion: string;
+    stepDepartment: string;
+    stepType: string;
+    filterAll: string;
     filterLegislative: string;
     filterMunicipal: string;
-    expectedReleaseLabel: string;
+    resultsHeadingAll: string;
+    resultsShown: string;
+    departmentsCountSuffix: string;
+    regionSuffix: string;
+    departmentSuffix: string;
+    constituencySuffix: string;
+    councilSuffix: string;
+    sourceCardTitle: string;
+    coverageNoteLabel: string;
+  };
+  lists: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    badgeLegislative: string;
+    badgeMunicipal: string;
+    switchConstituency: string;
+    switchCouncil: string;
+    closeSwitcher: string;
+    selectBoundaryTitle: string;
+    selectBoundaryPrompt: string;
+    chooseBoundaryLabel: string;
+    sortBannerTitle: string;
+    sortBannerBodyLegislative: string;
+    sortBannerBodyMunicipal: string;
+    listHeadTag: string;
+    titularHeading: string;
+    alternateHeading: string;
+    previewHeading: string;
+    showAllCandidates: string;
+    showTopPreview: string;
     awaitingTitle: string;
-    candidatesCount: string;
-    titularRole: string;
-    alternateRole: string;
-    councillorRole: string;
+    expectedReleaseLabel: string;
+    registeredPartiesHeading: string;
   };
   assembly: {
+    eyebrow: string;
+    seatsTag: string;
     title: string;
     lead: string;
+    tabCurrent: string;
     tab2027: string;
-    tabOutgoing: string;
-    totalSeatsLabel: string;
+    sortedTitle: string;
+    totalLabel: string;
     preElectionTitle: string;
     regionalBreakdownTitle: string;
-    partyBreakdownTitle: string;
-    seatsShareLabel: string;
+    scheduledLabel: string;
   };
   status: {
+    eyebrow: string;
     title: string;
     lead: string;
-    datasetsHeading: string;
-    offlineHeading: string;
-    offlineCacheAction: string;
-    offlineCacheDone: string;
-    offlineCacheUnsupported: string;
-    offlineCacheError: string;
-    cachedAtLabel: string;
-    payloadLabel: string;
+    cacheTitle: string;
+    badgeReady: string;
+    badgeOnlineOnly: string;
+    badgeChecking: string;
+    storedLabel: string;
+    lastCheckedLabel: string;
+    neverChecked: string;
+    checkUpdatesBtn: string;
+    checkingUpdatesBtn: string;
+    checkResultUpToDate: string;
+    checkResultOffline: string;
+    checkResultError: string;
+    freshnessHeading: string;
+    methodologyHeading: string;
     electionDateLabel: string;
     listsDateLabel: string;
-    projectScopeHeading: string;
   };
   datasetStatusLabels: Record<DatasetStatus, string>;
 }
@@ -87,85 +120,121 @@ export interface UIStrings {
 export const DICTIONARY: Record<Locale, UIStrings> = {
   fr: {
     brandName: "Civic237",
-    electionSubtitle: "Législatives & Municipales · 7 fév. 2027",
+    headerStatusReady: "Prêt hors-ligne",
+    headerStatusOnline: "En ligne",
+    headerStatusOffline: "Hors-ligne",
     nav: {
-      boundaries: "Limites",
-      lists: "Listes 2027",
+      explorer: "Explorer",
+      lists: "Listes",
       assembly: "Assemblée",
-      status: "Données",
+      data: "Données",
     },
     common: {
+      sortedAlphabetically: "Triées par ordre alphabétique",
       alphabeticalNotice:
-        "Tri alphabétique neutre : aucun classement ou mise en avant éditoriale.",
+        "Triées par ordre alphabétique strict par sigle officiel, sans classement éditorial.",
       senateExcludedShort:
-        "Le Sénat est exclu pour le moment (législatives & municipales uniquement).",
+        "Le Sénat est exclu pour le moment (aucun renouvellement lors de ce scrutin).",
       sourceLabel: "Source",
-      updatedLabel: "Mis à jour",
       allRegions: "Toutes les régions",
       allDepartments: "Tous les départements",
-      allParties: "Tous les partis",
       regionLabel: "Région",
       departmentLabel: "Département",
-      partyLabel: "Parti",
       seatsUnit: "sièges",
       seatUnitSingular: "siège",
-      councilSeatsUnit: "conseillers",
-      noResults: "Aucun élément ne correspond à ces filtres.",
+      listsUnit: "listes",
+      listUnitSingular: "liste",
+      noResults: "Aucune circonscription ou commune ne correspond aux filtres.",
       skipToContent: "Aller au contenu",
+      clearSearch: "Effacer la recherche",
     },
     boundaries: {
-      title: "Limites & circonscriptions",
-      lead: "Explorez les circonscriptions législatives et les communes municipales du Cameroun.",
-      modeLegislative: "Législatives",
-      modeMunicipal: "Municipales",
-      constituenciesHeading: "Circonscriptions législatives",
-      municipalitiesHeading: "Communes & arrondissements",
-      departmentsCovered: "Départements",
-      capitalLabel: "Chef-lieu",
-      coverageBanner: "Couverture actuelle du jeu de données",
-      kindCommune: "Commune",
-      kindArrondissement: "Commune d'arrondissement",
-    },
-    lists: {
-      title: "Listes de candidatures 2027",
-      lead: "Préparé pour l'intégration des listes officielles attendues le 9 décembre 2026.",
-      filterAllTypes: "Tous scrutins",
+      eyebrow: "ÉLECTIONS DU 7 FÉV. 2027",
+      liteTag: "2G/3G LITE",
+      title: "Explorateur des limites électorales",
+      lead: "Trouvez votre circonscription législative ou commune municipale et consultez le nombre de sièges.",
+      searchPlaceholder: "Rechercher circonscription, commune, département...",
+      browseHeading: "Parcourir par territoire",
+      sortedAz: "Tri A–Z",
+      stepRegion: "1. Région",
+      stepDepartment: "2. Département",
+      stepType: "3. Type de scrutin",
+      filterAll: "Tous",
       filterLegislative: "Législatives",
       filterMunicipal: "Municipales",
-      expectedReleaseLabel: "Publication officielle attendue",
-      awaitingTitle: "En attente de publication officielle (9 déc. 2026)",
-      candidatesCount: "candidats",
-      titularRole: "Titulaire",
-      alternateRole: "Suppléant",
-      councillorRole: "Conseiller",
+      resultsHeadingAll: "Limites électorales",
+      resultsShown: "AFFICHÉES",
+      departmentsCountSuffix: "départements",
+      regionSuffix: "Région",
+      departmentSuffix: "Département",
+      constituencySuffix: "Circonscription",
+      councilSuffix: "Commune",
+      sourceCardTitle: "Source des limites électorales",
+      coverageNoteLabel: "Couverture actuelle",
+    },
+    lists: {
+      eyebrow: "LISTES DE CANDIDATURES",
+      title: "Listes de candidatures 2027",
+      lead: "Sélectionnez une circonscription législative ou une commune pour consulter les listes.",
+      badgeLegislative: "Législatives",
+      badgeMunicipal: "Municipales",
+      switchConstituency: "Changer de circonscription",
+      switchCouncil: "Changer de commune",
+      closeSwitcher: "Fermer le sélecteur",
+      selectBoundaryTitle: "Choisir une circonscription ou commune",
+      selectBoundaryPrompt:
+        "Aucune limite n'est encore sélectionnée. Choisissez une région, un département et une circonscription ou commune pour afficher les listes 2027.",
+      chooseBoundaryLabel: "Circonscription ou commune",
+      sortBannerTitle: "Triées par ordre alphabétique",
+      sortBannerBodyLegislative:
+        "Les listes sont classées par ordre alphabétique du sigle officiel.",
+      sortBannerBodyMunicipal:
+        "Les listes municipales sont classées par ordre alphabétique du sigle officiel.",
+      listHeadTag: "Tête de liste",
+      titularHeading: "Candidats titulaires",
+      alternateHeading: "Candidats suppléants",
+      previewHeading: "Tête de liste et premiers candidats",
+      showAllCandidates: "Afficher tous les candidats",
+      showTopPreview: "Afficher l'aperçu (5 premiers)",
+      awaitingTitle: "Publication officielle attendue",
+      expectedReleaseLabel: "Parution ELECAM attendue",
+      registeredPartiesHeading: "Partis suivis (ordre alphabétique)",
     },
     assembly: {
-      title: "Assemblée nationale (180 sièges)",
-      lead: "Répartition des 180 sièges par parti et par région.",
-      tab2027: "Scrutin 2027",
-      tabOutgoing: "Sortante (2020)",
-      totalSeatsLabel: "Total légal",
+      eyebrow: "APERÇU DE LA CHAMBRE",
+      seatsTag: "180 SIÈGES",
+      title: "Assemblée nationale",
+      lead: "180 sièges élus au suffrage direct dans les 10 régions.",
+      tabCurrent: "Composition actuelle",
+      tab2027: "Résultats 2027",
+      sortedTitle: "Triées par ordre alphabétique",
+      totalLabel: "TOTAL",
       preElectionTitle: "Statut pré-électoral — Scrutin du 7 février 2027",
       regionalBreakdownTitle: "Répartition des 180 sièges par région",
-      partyBreakdownTitle: "Composition sortante par parti (180 sièges)",
-      seatsShareLabel: "sièges sur 180",
+      scheduledLabel: "Scrutin prévu",
     },
     status: {
+      eyebrow: "TRANSPARENCE & CACHE",
       title: "État des données & mode hors-ligne",
-      lead: "Traçabilité des sources, dates de mise à jour et cache local pour connexions 2G/3G.",
-      datasetsHeading: "Jeux de données actifs",
-      offlineHeading: "Mode hors-ligne & faible bande passante",
-      offlineCacheAction: "Enregistrer les 4 écrans hors-ligne",
-      offlineCacheDone: "Pages statiques mises en cache dans ce navigateur.",
-      offlineCacheUnsupported:
-        "Le cache navigateur avancé n'est pas disponible sur cet appareil ; la mise en cache HTTP reste active.",
-      offlineCacheError:
-        "Impossible de mettre en cache pour le moment. Réessayez avec une connexion active.",
-      cachedAtLabel: "Dernière sauvegarde locale",
-      payloadLabel: "Empreinte initiale estimée",
-      electionDateLabel: "Date du scrutin",
-      listsDateLabel: "Publication attendue des listes",
-      projectScopeHeading: "Périmètre & neutralité",
+      lead: "Conçu pour les réseaux 2G/3G : aucune requête en arrière-plan, stockage local compact et sources explicites.",
+      cacheTitle: "Cache local de l'appareil",
+      badgeReady: "Prêt hors-ligne",
+      badgeOnlineOnly: "En ligne",
+      badgeChecking: "Vérification...",
+      storedLabel: "stockés",
+      lastCheckedLabel: "Dernière vérification",
+      neverChecked: "Pas encore vérifié manuellement",
+      checkUpdatesBtn: "Vérifier les mises à jour",
+      checkingUpdatesBtn: "Vérification en cours...",
+      checkResultUpToDate: "Données à jour et pages mises en cache localement.",
+      checkResultOffline:
+        "Appareil hors-ligne : les données embarquées et le cache local restent disponibles.",
+      checkResultError:
+        "Vérification impossible pour le moment. Les données locales restent utilisables.",
+      freshnessHeading: "Fraîcheur des jeux de données",
+      methodologyHeading: "Neutralité éditoriale & méthodologie",
+      electionDateLabel: "Scrutin",
+      listsDateLabel: "Listes attendues",
     },
     datasetStatusLabels: {
       seed: "Jeu initial",
@@ -176,85 +245,121 @@ export const DICTIONARY: Record<Locale, UIStrings> = {
   },
   en: {
     brandName: "Civic237",
-    electionSubtitle: "Legislative & Municipal · Feb 7, 2027",
+    headerStatusReady: "Offline ready",
+    headerStatusOnline: "Online",
+    headerStatusOffline: "Offline",
     nav: {
-      boundaries: "Boundaries",
-      lists: "2027 Lists",
+      explorer: "Explorer",
+      lists: "Lists",
       assembly: "Assembly",
-      status: "Data Status",
+      data: "Data",
     },
     common: {
+      sortedAlphabetically: "Sorted alphabetically",
       alphabeticalNotice:
-        "Neutral alphabetical order: no editorial ranking or spotlighting.",
+        "Strictly sorted alphabetically by official party acronym, with no editorial ranking.",
       senateExcludedShort:
-        "Senate excluded for now (legislative & municipal elections only).",
+        "The Senate is excluded for now (no renewal in this election).",
       sourceLabel: "Source",
-      updatedLabel: "Updated",
       allRegions: "All regions",
       allDepartments: "All departments",
-      allParties: "All parties",
       regionLabel: "Region",
       departmentLabel: "Department",
-      partyLabel: "Party",
       seatsUnit: "seats",
       seatUnitSingular: "seat",
-      councilSeatsUnit: "councillors",
-      noResults: "No records match the selected filters.",
+      listsUnit: "lists",
+      listUnitSingular: "list",
+      noResults: "No constituency or council matches these filters.",
       skipToContent: "Skip to content",
+      clearSearch: "Clear search",
     },
     boundaries: {
-      title: "Boundaries & constituencies",
-      lead: "Browse legislative constituencies and municipal councils across Cameroon.",
-      modeLegislative: "Legislative",
-      modeMunicipal: "Municipal",
-      constituenciesHeading: "Legislative constituencies",
-      municipalitiesHeading: "Municipalities & subdivisions",
-      departmentsCovered: "Departments",
-      capitalLabel: "Capital",
-      coverageBanner: "Current dataset coverage",
-      kindCommune: "Municipality",
-      kindArrondissement: "Subdivisional council",
-    },
-    lists: {
-      title: "2027 candidate lists",
-      lead: "Ready for structured integration of official lists expected December 9, 2026.",
-      filterAllTypes: "All elections",
+      eyebrow: "7 FEB 2027 ELECTIONS",
+      liteTag: "2G/3G LITE",
+      title: "Electoral Boundaries Explorer",
+      lead: "Find your legislative constituency or municipal council and inspect official seat allocations.",
+      searchPlaceholder: "Search constituency, council, department...",
+      browseHeading: "Browse by territory",
+      sortedAz: "Sorted A–Z",
+      stepRegion: "1. Region",
+      stepDepartment: "2. Department",
+      stepType: "3. Election type",
+      filterAll: "All",
       filterLegislative: "Legislative",
       filterMunicipal: "Municipal",
-      expectedReleaseLabel: "Expected official release",
-      awaitingTitle: "Awaiting official publication (Dec 9, 2026)",
-      candidatesCount: "candidates",
-      titularRole: "Titular",
-      alternateRole: "Alternate",
-      councillorRole: "Councillor",
+      resultsHeadingAll: "Boundaries",
+      resultsShown: "SHOWN",
+      departmentsCountSuffix: "departments",
+      regionSuffix: "Region",
+      departmentSuffix: "Department",
+      constituencySuffix: "Constituency",
+      councilSuffix: "Council",
+      sourceCardTitle: "Boundary data source",
+      coverageNoteLabel: "Current coverage",
+    },
+    lists: {
+      eyebrow: "CANDIDATE LISTS",
+      title: "2027 Candidate Lists",
+      lead: "Select a legislative constituency or municipal council to inspect candidate lists.",
+      badgeLegislative: "Legislative",
+      badgeMunicipal: "Municipal",
+      switchConstituency: "Switch constituency",
+      switchCouncil: "Switch council",
+      closeSwitcher: "Close selector",
+      selectBoundaryTitle: "Select a constituency or council",
+      selectBoundaryPrompt:
+        "No boundary is selected yet. Pick a region, department, and constituency or council to view 2027 candidate lists.",
+      chooseBoundaryLabel: "Constituency or council",
+      sortBannerTitle: "Sorted alphabetically",
+      sortBannerBodyLegislative:
+        "Candidate lists are ordered alphabetically by official party acronym.",
+      sortBannerBodyMunicipal:
+        "Municipal council lists are ordered alphabetically by official party acronym.",
+      listHeadTag: "List head",
+      titularHeading: "Titular candidates",
+      alternateHeading: "Alternate candidates",
+      previewHeading: "List head & top candidates",
+      showAllCandidates: "Show all candidates",
+      showTopPreview: "Show top 5 preview",
+      awaitingTitle: "Awaiting official publication",
+      expectedReleaseLabel: "Expected ELECAM release",
+      registeredPartiesHeading: "Tracked parties (alphabetical order)",
     },
     assembly: {
-      title: "National Assembly (180 seats)",
-      lead: "Distribution of the 180 seats by party and by region.",
-      tab2027: "2027 Election",
-      tabOutgoing: "Outgoing (2020)",
-      totalSeatsLabel: "Constitutional total",
+      eyebrow: "CHAMBER OVERVIEW",
+      seatsTag: "180 SEATS",
+      title: "National Assembly",
+      lead: "180 directly elected seats across 10 regions.",
+      tabCurrent: "Current composition",
+      tab2027: "2027 Results",
+      sortedTitle: "Sorted alphabetically",
+      totalLabel: "TOTAL",
       preElectionTitle: "Pre-election status — February 7, 2027 vote",
       regionalBreakdownTitle: "180-seat allocation by region",
-      partyBreakdownTitle: "Outgoing composition by party (180 seats)",
-      seatsShareLabel: "of 180 seats",
+      scheduledLabel: "Scheduled vote",
     },
     status: {
-      title: "Data status & offline mode",
-      lead: "Source transparency, update timestamps, and local caching for 2G/3G networks.",
-      datasetsHeading: "Active datasets",
-      offlineHeading: "Offline & low-bandwidth readiness",
-      offlineCacheAction: "Save all 4 screens for offline use",
-      offlineCacheDone: "Static pages cached in this browser.",
-      offlineCacheUnsupported:
-        "Browser Cache API is unavailable on this device; standard HTTP caching still applies.",
-      offlineCacheError:
-        "Unable to save offline snapshot right now. Retry when connected.",
-      cachedAtLabel: "Last saved locally",
-      payloadLabel: "Estimated initial payload",
+      eyebrow: "TRANSPARENCY & CACHE",
+      title: "Data Status & Offline Mode",
+      lead: "Designed for 2G/3G networks: no background polling, compact local storage, and explicit source attribution.",
+      cacheTitle: "Local device cache",
+      badgeReady: "Ready offline",
+      badgeOnlineOnly: "Online",
+      badgeChecking: "Checking...",
+      storedLabel: "stored",
+      lastCheckedLabel: "Last checked",
+      neverChecked: "Not checked manually yet",
+      checkUpdatesBtn: "Check for updates",
+      checkingUpdatesBtn: "Checking for updates...",
+      checkResultUpToDate: "Datasets are up to date and static routes are cached locally.",
+      checkResultOffline:
+        "Device is offline: bundled datasets and cached pages remain available.",
+      checkResultError:
+        "Unable to reach the server right now. Bundled local data remains available.",
+      freshnessHeading: "Dataset freshness",
+      methodologyHeading: "Editorial neutrality & methodology",
       electionDateLabel: "Election date",
-      listsDateLabel: "Expected list release",
-      projectScopeHeading: "Scope & neutrality",
+      listsDateLabel: "Lists expected",
     },
     datasetStatusLabels: {
       seed: "Starter seed",
@@ -263,6 +368,50 @@ export const DICTIONARY: Record<Locale, UIStrings> = {
       awaiting_publication: "Awaiting release",
     },
   },
+};
+
+const COLLATORS: Record<Locale, Intl.Collator> = {
+  fr: new Intl.Collator("fr", { sensitivity: "base", numeric: true }),
+  en: new Intl.Collator("en", { sensitivity: "base", numeric: true }),
+};
+
+const DATE_FORMATTERS: Record<Locale, Intl.DateTimeFormat> = {
+  fr: new Intl.DateTimeFormat("fr-CM", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  }),
+  en: new Intl.DateTimeFormat("en-GB", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  }),
+};
+
+const SHORT_DATE_FORMATTERS: Record<Locale, Intl.DateTimeFormat> = {
+  fr: new Intl.DateTimeFormat("fr-CM", {
+    month: "short",
+    day: "2-digit",
+    timeZone: "UTC",
+  }),
+  en: new Intl.DateTimeFormat("en-GB", {
+    month: "short",
+    day: "2-digit",
+    timeZone: "UTC",
+  }),
+};
+
+const PERCENT_FORMATTERS: Record<Locale, Intl.NumberFormat> = {
+  fr: new Intl.NumberFormat("fr-CM", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  }),
+  en: new Intl.NumberFormat("en-GB", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  }),
 };
 
 export function pickText(text: BilingualText, locale: Locale): string {
@@ -274,10 +423,7 @@ export function sortAlphabetical<T>(
   getLabel: (item: T) => string,
   locale: Locale,
 ): T[] {
-  const collator = new Intl.Collator(locale, {
-    sensitivity: "base",
-    numeric: true,
-  });
+  const collator = COLLATORS[locale];
   return [...items].sort((a, b) => collator.compare(getLabel(a), getLabel(b)));
 }
 
@@ -288,10 +434,19 @@ export function formatIsoDate(isoDate: string, locale: Locale): string {
   if (Number.isNaN(parsed.getTime())) {
     return isoDate;
   }
-  return new Intl.DateTimeFormat(locale === "fr" ? "fr-CM" : "en-GB", {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-  }).format(parsed);
+  return DATE_FORMATTERS[locale].format(parsed);
+}
+
+export function formatShortDayMonth(isoDate: string, locale: Locale): string {
+  const parsed = new Date(
+    isoDate.length === 10 ? `${isoDate}T00:00:00Z` : isoDate,
+  );
+  if (Number.isNaN(parsed.getTime())) {
+    return isoDate;
+  }
+  return SHORT_DATE_FORMATTERS[locale].format(parsed);
+}
+
+export function formatPercent(value: number, locale: Locale): string {
+  return `${PERCENT_FORMATTERS[locale].format(value)}%`;
 }
